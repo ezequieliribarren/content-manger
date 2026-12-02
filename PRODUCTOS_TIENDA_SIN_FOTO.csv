@@ -1,0 +1,165 @@
+﻿ID producto;Nombre;Imagenes hoy;Hay foto en el ZIP
+379882299;Llave Palanca Micro 2P 3A ON-ON;0;No
+379882306;Llave Palanca Micro 3P 3A ON-ON;0;No
+379882317;Llave Palanca Micro 6P 6A ON-ON;0;No
+379882321;Llave Palanca Mini 2P ON-OFF 3A 220V;0;No
+379882325;Llave Palanca Mini 3P ON-ON 3A 220V;0;No
+379882331;Llave Palanca Mini 3P ON-OFF-ON 3A 220V;0;No
+379882338;Llave Palanca Mini 6P ON-ON 3A 220V;0;No
+379882347;Llave Palanca HH 2P ON-OFF 10A 220V;0;No
+379882355;Llave Palanca HH 3P ON-ON 10A 220V;0;No
+379882363;Llave Palanca HH 3P ON-OFF-ON 10A 220V;0;No
+379882369;Llave Palanca HH 4P ON-OFF 10A 220V;0;No
+379882378;Llave Palanca HH 6P ON-ON 10A 220V;0;No
+379882387;Llave Palanca HH 6P ON-OFF-ON 6A 220V;0;No
+379882395;Llave Palanca 15A HH 2P ON-OFF 15A 220V;0;No
+379882400;Llave Palanca 15A HH 3P ON-ON 15A 220V;0;No
+379882411;Llave Palanca 15A HH 3P ON-OFF-ON 15A 220V;0;No
+379882417;Llave Palanca 15A HH 6P ON-ON 15A 220V;0;No
+379882426;Llave Palanca 15A HH 6 P ON-OFF-ON 15A 220V;0;No
+379882432;Llave Tecla Micro 2P Negra ON-OFF 3A 220V;0;No
+379882440;Llave Tecla Micro 3P Negra ON-ON 3A 220V;0;No
+379882448;Llave Tecla Micro 2P Blanca ON-OFF 3A 220V;0;No
+379882459;Llave Tecla Micro 3P Roja ON-OFF-ON 3A 220V;0;No
+379882470;Llave Tecla Mini 2P Negra ON-OFF 6A 220V;0;No
+379882478;Llave Tecla Mini 3P Negra ON-ON 6A 220V;0;No
+379882483;Llave Tecla Mini 3P Gris ON-ON 6A 220V;0;No
+379882491;Llave Tecla Micro 3P Negra ON-OFF-ON 3A 250V;0;No
+379882502;Llave Tecla Mini 3P Negra ON-OFF-ON 6A 220V;0;No
+379882507;Llave Tecla Mini 2P Roja ON-OFF 6A 220V;0;No
+379882515;Llave Tecla Mini 3P Roja ON-ON 6A 220V;0;No
+379882520;Llave Tecla 3P Roja ON-OFF 3A 250V C/luz.water Proof.;0;No
+379882532;Llave Tecla 3P Roja ON-OFF-ON 6A 220V;0;No
+379882540;Llave Tecla Mini 3P Roja ON-OFF 6A 220V con Luz;0;No
+379882549;Llave Tecla Mini 3P Roja ON-ON 6A 220V con Luz;0;No
+379882554;Llave Tecla Redonda 2P Roja ON-OFF 6A 220V;0;No
+379882559;Llave Tecla Redonda 3P Roja ON-OFF 6A 220V con Luz;0;No
+379882566;Llave Tecla Redonda 3P Roja ON-ON 6A 220V;0;No
+379882573;Llave Tecla Redonda 3P Roja ON-OFF-ON 6A 220V;0;No
+379882578;Llave Tecla Rectangular 2P Negra ON-ON 15A 220V;0;No
+379882591;Llave Tecla Rectangular 3P Negra ON-ON 15A 220V;0;No
+379882600;Llave Tecla Rectangular 3P Negra ON-OFF-ON 15A 220V;0;No
+379882604;Llave Tecla Rectangular 3P Roja ON-ON 15A 220V;0;No
+379882612;Llave Tecla Rectangular 3P Roja ON-ON 16A 220V con Luz;0;No
+379882621;Llave Tecla Rectangular Doble 3P Roja ON-ON 15A 220V con Luz;0;No
+379882631;Llave Tecla 3P Roja ON-OFF 10A 220V con Luz;0;No
+379882641;Llave Tecla 4P Negra ON-OFF 6A 220V;0;No
+379882651;Llave Tecla 4P Roja ON-ON 6A 220V;0;No
+379882658;Llave Tecla Cuadrada 4P Roja ON-OFF 16A 220V con Luz;0;No
+379882665;Llave Tecla Cuadrada 4P Roja ON-OFF 16A 220V;0;No
+379882676;Llave Tecla Cuadrada 4P Negra ON-OFF 16A 220V;0;No
+379882685;Llave Tecla Cuadrada 6P Negra ON-ON 16A 220V;0;No
+379882693;Llave Tecla Cuadrada 6P Negra ON-OFF-ON 16A 220V;0;No
+379882702;Llave Tecla Cuadrada 6P Roja ON-ON 16A 220V;0;No
+379882712;Llave Tecla Cuadrada 6P Roja ON-OFF-ON 16A 220V;0;No
+379882718;Llave Tecla Cuadrada 6P Roja ON-ON 10A 250V con Luz;0;No
+379882723;Llave Tecla Cuadrada 6P Roja ON-OFF-ON 16A 220V con Luz;0;No
+379882730;Pulsador Mini Rojo Normal Abierto 1A 250V;0;No
+379882737;Pulsador Mini Negro Normal Cerrado 1A 250V;0;No
+379882744;Pulsador Redondo Rojo Normal Abierto 3A 250V;0;No
+379882753;Pulsador Redondo Rojo Normal Cerrado 3A 250V;0;No
+379882763;Pulsador Redondo Rojo Normal Abierto 3A 250V con Retención;0;No
+379882775;Pulsador S/Ret. Cuadrado Rojo NA 3A 250V;0;No
+379882781;Pulsador Cuadrado Rojo Normal Cerrado 3A 250V;0;No
+379882789;Pulsador C/Ret. Cuadrado Rojo 3A 250V;0;No
+379882798;Pulsador Redondo Rojo Metálico Normal Abierto 3A 250V;0;No
+379882807;Pulsador Redondo Rojo Metálico Normal Cerrado 3A 250V;0;No
+379882815;Microswitch Mini sin Leva 2A 250V;0;No
+379882825;Microswitch Mini con Leva 2A 250V;0;No
+379882832;Microswitch Chico sin Leva 3A 250V;0;No
+379882839;Microswitch Mini con Leva 3A 250V;0;No
+379882850;Microswitch Mini sin Leva 3A 250V;0;No
+379882861;Microswitch con Leva Corta 16mm 5A 250V;0;No
+379882870;Microswitch con Leva Larga 29mm 5A 250V;0;No
+379882875;Microswitch con Leva Curva 20mm 5A 250V;0;No
+379882881;Microswitch con Leva con Rueda 18,6mm 5A 250V;0;No
+379882893;Microswitch sin Leva 16A 250V;0;No
+379882905;Microswitch con Leva Corta 14mm 16A 250V;0;No
+379882914;Microswitch con Leva Larga 27mm 16A 250V;0;No
+379882925;Microswitch con Leva Curva 28mm 16A 250V;0;No
+379882931;Microswitch con Leva con Rueda 25,5mm 16A 250V;0;No
+379882941;Fusible de Vidrio 20mm x 100 Unidades;0;No
+379882949;Fusible de Vidrio 30mm x 100 Unidades;0;No
+379882959;Fusible Automotor x 100 Unid. Standard;0;No
+379882966;Fusible Automotor x 100 Unid. Tamaño Mini;0;No
+379882974;Portafusible Panel 20mm con Destornillador;0;No
+379882987;Portafusible Panel 30mm con Muesca;0;No
+379882996;Portafusible Panel 20mm;0;No
+379883005;Portafusible Panel 30mm;0;No
+379883014;Portafusible Cunita con Tapa 20mm x 5mm;0;No
+379883021;Portafusible Cunita con Tapa 30mm x 6mm;0;No
+379883031;Portafusible Cunita para Cable 20mm x 5mm;0;No
+379883043;Portafusible Cunita para Cable 30mm x 5mm;0;No
+379883050;Portafusible E Panel Rectangular Negro 5X5X20mm;0;No
+379883061;Clip Portafusible para Circuito Impreso Tipo y 20mm x 5mm;0;No
+379883071;Clip Portafusible para Circuito Impreso Tipo y 30mm x 5mm;0;No
+379883083;Clip Portafusible para Circuito Impreso Tipo h 20mm x 5mm;0;No
+379883096;Clip Portafusible para Circuito Impreso Tipo Automotor;0;No
+379883103;Portafusible Aéreo 5mm x 20mm;0;No
+379883112;Portafusible Aéreo 6mm x 30mm;0;No
+379883124;Portafusible Aéreo Reforzado 5mm x 20mm;0;No
+379883137;Portafusible Aéreo Reforzado 6mm x 30mm;0;No
+379883147;Portafusible para Automotor;0;No
+379883154;Portafusible Aéreo para Automotor con Tapa;0;No
+379883161;Ficha PC 220 Macho 3 Patas para Cable;0;No
+379883169;Ficha PC 220 Hembra 3 Patas para Cable;0;No
+379883175;Ficha PC 220 Macho 3 Patas para Chasis;0;No
+379883184;Ficha PC 220 Hembra 3 Patas para Chasis;0;No
+379883194;Conector AC-TECLA+PORTAFUSE20+TOMA;0;No
+379883202;Toma 3 Patas 10A 220V P/embutir;0;No
+379883210;Portapila para 1 Pila AA 34X68mm;0;No
+379883216;Portabaterias 9V Clip;0;No
+379883225;Portapilas para 2 Pilas AA con Dip. 30X58mm;0;No
+379883233;Portapila para 4 Pilas AA 30X30X58mm 15CM de Cable;0;No
+379883241;Portapila para 4 Pilas AA con Dip. 30X30X58mm;0;No
+379883249;9 DE JULIO (100018) Caja Hº Liviana Rectangular Aluminizada CH 20;0;No
+379883258;9 DE JULIO (100020) Caja Hº Liviana Octogonal Chica Aluminizada CH 20;0;No
+379883266;KALOP (KL02474) Accesorios Caja Cable Canal Rectangular Blanca (B/120);0;No
+379883272;GEN ROD (02210PG-12) Caja de Embutir Rectangular Plástica x12;0;No
+379883280;GEN ROD (02224PG) Caja de Embutir Mignon;0;No
+379883286;9 DE JULIO (100021) Caja Hº Liviana Mignon 5X5 Aluminizada CH.20;0;No
+379883294;GEN ROD (02211PG-12) Caja de Embutir Octogonal Plástica x12;0;No
+379883305;GEN ROD (02219PB) Caja Rectangular ECOO Blanca T/cable Canal;0;No
+379883315;GEN ROD (02222PG) Caja de Embutir Octogonal Grande C/ Oreja Plástica;0;No
+379883325;GEN ROD (02215PB) Caja Rectangular Exterior Blanca T/cable Canal;0;No
+379883332;GEN ROD (22111108B) Caja Conexión Estanca PVC 115x115x80 Blanca;0;No
+379883343;KALOP (KD02100) Caja Embutir Rectangular 10X5 Gris (B/180);0;No
+379883355;GEN ROD (22111106B) Caja Conexión Estanca PVC 115x115x65 Blanca;0;No
+379883362;GEN ROD (22090905B) Caja Conexión Estanca PVC 90x90x55 Blanca;0;No
+379883371;KALOP (KL02472) Caja P/ Térmica DIN Exterior 2 Modulos sin Puerta;0;No
+379883383;TAAD (CT-2004) Caja Exterior PVC 2 a 4 Bocas DIN C/puerta;0;No
+379883392;9 DE JULIO (100019) Caja Hº Liviana Rectangular Profunda CH.20;0;No
+379883402;GEN ROD (22090907B) Caja Conexión Estanca PVC 90x90x75 Blanca;0;No
+379883414;GEN ROD (04008) Caja para Térmica 8 Bocas Embutir Plástica ECOO;0;No
+379883424;KALOP (KD02301) Caja de Paso Exterior Octogonal Grande C/tapa;0;No
+379883437;GEN ROD (04004) Caja para Térmica 4 Bocas Embutir Plástica ECOO;0;No
+379883449;GEN ROD (04012) Caja para Térmica 12 Bocas Embutir Plástica ECOO;0;No
+379883459;KALOP (KD02302) Caja de Paso Octogonal Exterior C/tapa Black;0;No
+379883468;GEN ROD (04531BF) Caja Térmica Exterior 8 Bocas con Tapa Fume ECOO;0;No
+379883476;AG MET. (AGHCLLLR02) Caja Octogonal Profunda Losa Radiante Galvanizada;0;No
+379883488;KALOP (KL42113) Sigma Caja Derivación Rectangular IP40 Gris;0;No
+379883496;GEN ROD (04016) Caja para Térmica 16 Bocas Embutir Plástica ECOO;0;No
+379883509;TAAD (T205) Caja Exterior PVC 1 a 2 Bocas DIN C/puerta;0;No
+379883518;GEN ROD (22161608B) Caja Conexión Estanca PVC 165x165x80 Blanca;0;No
+379883526;CONEXTUBE (45000036) Caja Térmica Embutir 4 Polos Bombe ECOO;0;No
+379883534;GEN ROD (22111608B) Caja Conexión Estanca PVC 115x165x80 Blanca;0;No
+379883543;CONEXTUBE (45009981) Caja de Conexión Estanca PVC 100X100X50;0;No
+379883550;9 DE JULIO (100003) Caja Hº Liviana Octogonal Grande Aluminizada CH.20;0;No
+379883559;TAAD (T220) Caja Exterior PVC 8 a 12 Bocas DIN C/puerta;0;No
+379883566;GEN ROD (04505BF) Caja Térmica Exterior 4 Bocas con Tapa Fume;0;No
+379883575;GEN ROD (22161611B) Caja Conexión Estanca PVC 165x165x110 Blanca;0;No
+379883585;CONEXTUBE (44000044) Caja Pilar DIN IP 55 P/ 4 Polos;0;No
+379883595;GEN ROD (22111108G) Caja Conexión Estanca PVC 115x115x80 Gris;0;No
+379883605;KALOP (KD02105) Caja Embutir Octogonal Grande Gris;0;No
+379883618;CONEXTUBE (45010000) Caja de Conexión Estanca PVC 150X150X80;0;No
+379883628;GEN ROD (02217PG) Caja Octogonal Exterior con Tapa y Tapones Gris;0;No
+379883636;GEN ROD (22111111B) Caja Conexión Estanca PVC 115x115x110 Blanca;0;No
+379883645;GEN ROD (04024) Caja para Térmica 24 Bocas Embutir Plástica ECOO;0;No
+379883656;CONEXTUBE (45000040) Caja Térmica Embutir 8 Polos Bombe ECOO;0;No
+379883662;GEN ROD (22212113B) Caja Conexión Estanca PVC 210x210x135 Blanca;0;No
+379883671;CONEXTUBE (45009961) Caja de Conexión Estanca PVC 80X80X50;0;No
+379883677;GEN ROD (22111606B) Caja Conexión Estanca PVC 115x165x65 Blanca;0;No
+379883687;GEN ROD (22090905G) Caja Conexión Estanca PVC 90x90x55 Gris;0;No
+379883696;GEN ROD (04534BF) Caja Exterior TM 12 Bocas con Tapa Fume Blanco;0;No
+379883958;Cablecanal 60X40mm Calado x M;0;No
+379883964;Cablecanal 70X50;0;No

@@ -119,7 +119,7 @@
   heroTl
     .from(".fa-hero .fa-reveal", { y: 30, autoAlpha: 0, duration: 1.1, stagger: 0.1 }, 0.35)
     .from(kidsOf(document.querySelector(".fa-hero .fa-stagger") || document.createElement("i")), { y: 20, autoAlpha: 0, duration: 0.9, stagger: 0.08 }, 0.8)
-    .from(".fa-hero__photo", { clipPath: "inset(100% 0% 0% 0% round 999px 999px 28px 28px)", duration: 1.6, ease: "expo.inOut" }, 0)
+    .from(".fa-hero__photo", { clipPath: "inset(100% 0% 0% 0% round 20px)", duration: 1.6, ease: "expo.inOut" }, 0)
     .from(".fa-hero__photo img", { scale: 1.3, duration: 2, ease: "expo.out" }, 0.3)
     .from(".fa-hero__badge", { x: -40, autoAlpha: 0, duration: 1 }, 1)
     .from(".fa-header__inner", { autoAlpha: 0, duration: 1.2, ease: "power2.out" }, 0.2);

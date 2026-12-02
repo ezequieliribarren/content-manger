@@ -151,7 +151,7 @@ p { margin: 0 0 1em; }
     radial-gradient(40% 40% at 10% 90%, rgba(95, 196, 189, .12), transparent 70%),
     var(--fa-cream);
 }
-.fa-hero__grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(32px, 6vw, 90px); align-items: center; }
+.fa-hero__grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: clamp(32px, 6vw, 90px); align-items: center; }
 .fa-hero__title {
   font-family: var(--fa-serif);
   font-size: clamp(3rem, 7.6vw, 6.6rem);
@@ -167,10 +167,10 @@ p { margin: 0 0 1em; }
 }
 .fa-hero__facts span { display: block; font-family: var(--fa-serif); font-size: 1.55rem; color: var(--fa-navy); line-height: 1.2; }
 
-.fa-hero__media { position: relative; }
+.fa-hero__media { position: relative; max-width: 440px; margin-left: auto; width: 100%; }
 .fa-hero__photo {
   margin: 0; position: relative; z-index: 2; overflow: hidden;
-  border-radius: 999px 999px var(--fa-radius) var(--fa-radius); /* arco, como una oreja / ventana */
+  border-radius: 20px;
   aspect-ratio: 4 / 5; box-shadow: var(--fa-shadow);
   background: var(--fa-cream-2);
 }

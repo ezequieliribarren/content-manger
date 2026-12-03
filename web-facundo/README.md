@@ -59,6 +59,7 @@ SEO local: title, descripción y Open Graph, más los datos estructurados `Medic
 | `facundo*.webp`, `cabina-ventana.webp`, `audiometro.webp`, `logo-circulo.webp` | Material del cliente | Uso propio |
 | `bebe.webp` | [Wikimedia Commons – "Newborn baby sleeps in a basket"](https://commons.wikimedia.org/wiki/File:Newborn_baby_sleeps_in_a_basket.jpg), autora: Elizabeth | CC0 |
 | `adulta.webp` | [Wikimedia Commons – "Smiling senior woman with curly hair portrait"](https://commons.wikimedia.org/wiki/File:Smiling_senior_woman_with_curly_hair_portrait.jpg), autor: Shixart1985 | **CC BY 2.0: requiere crédito** (ya está en el footer) |
+| `otoscopia.webp` | [Wikimedia Commons – "Otoscope exam"](https://commons.wikimedia.org/wiki/File:Otoscope_exam.JPG) | Dominio público |
 | `ninos-juego.webp` | StockSnap – "Children Playing" (G02Q6IVO8J) | CC0 |
 | `ninos-camino.webp` | StockSnap – "People Kids" (NY963ZH6T2) | CC0 |
 

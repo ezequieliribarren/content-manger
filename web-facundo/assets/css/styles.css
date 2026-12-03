@@ -218,7 +218,8 @@ p { margin: 0 0 1em; }
 /* ---------- Marquee ---------- */
 .fa-marquee { background: var(--fa-navy); color: var(--fa-cream); overflow: hidden; padding-block: 22px; }
 .fa-marquee__track { display: flex; align-items: center; gap: 36px; width: max-content; animation: fa-marquee 38s linear infinite; }
-.fa-marquee span { font-family: var(--fa-serif-text); font-size: clamp(1.4rem, 2.6vw, 2.2rem); white-space: nowrap; }
+.fa-marquee span { font-family: var(--fa-serif-text); font-size: clamp(1.4rem, 2.6vw, 2.2rem); white-space: nowrap; display: inline-block; transition: transform .35s ease, color .35s ease; }
+.fa-marquee span:hover { transform: scale(1.1); color: #fff; }
 .fa-marquee i { width: 10px; height: 10px; border-radius: 50%; background: var(--fa-lilac); flex: none; }
 @keyframes fa-marquee { to { transform: translateX(-50%); } }
 
@@ -228,11 +229,11 @@ p { margin: 0 0 1em; }
   position: relative;
   font-family: var(--fa-serif-text); font-size: clamp(1.8rem, 4.2vw, 3.6rem);
   line-height: 1.18; color: var(--fa-navy-deep); max-width: 1040px;
-  margin: 0 0 .6rem -.3em; padding: .12em .3em; border-radius: 16px;
-  background-color: rgba(223, 229, 243, 0); transition: background-color .45s ease;
+  margin: 0 0 1.4rem -.45em; padding-left: .45em;
+  box-shadow: inset 2px 0 0 rgba(132, 150, 189, 0); transition: box-shadow .6s ease;
   text-wrap: balance;
 }
-.fa-statement__text:hover { background-color: var(--fa-lilac-soft); }
+.fa-statement__text:hover { box-shadow: inset 2px 0 0 rgba(132, 150, 189, .8); }
 
 /* ---------- Secciones genéricas ---------- */
 .fa-section-head { max-width: 760px; margin-bottom: clamp(40px, 6vw, 80px); }

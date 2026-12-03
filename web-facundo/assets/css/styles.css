@@ -19,6 +19,7 @@
   --fa-muted: #4c6380;
 
   --fa-serif: "DM Serif Display", Georgia, "Times New Roman", serif;
+  --fa-serif-text: "DM Serif Text", Georgia, "Times New Roman", serif;
   --fa-sans: "Lexend", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 
   --fa-radius: 28px;
@@ -128,7 +129,7 @@ p { margin: 0 0 1em; }
 .fa-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
 .fa-brand img { width: 44px; height: 44px; border-radius: 50%; }
 .fa-brand__text { display: flex; flex-direction: column; line-height: 1.15; }
-.fa-brand__text strong { font-family: var(--fa-serif); font-weight: 400; font-size: 1.15rem; color: var(--fa-navy-deep); }
+.fa-brand__text strong { font-family: var(--fa-serif-text); font-weight: 400; font-size: 1.15rem; color: var(--fa-navy-deep); }
 .fa-brand__text small { font-size: .72rem; letter-spacing: .06em; color: var(--fa-muted); }
 .fa-nav { display: flex; gap: 32px; }
 .fa-nav a {
@@ -165,7 +166,7 @@ p { margin: 0 0 1em; }
   list-style: none; margin: 0; padding: 22px 0 0; display: flex; flex-wrap: wrap; gap: 14px 40px;
   border-top: 1px solid rgba(40, 75, 112, .15); font-size: .85rem; color: var(--fa-muted);
 }
-.fa-hero__facts span { display: block; font-family: var(--fa-serif); font-size: 1.55rem; color: var(--fa-navy); line-height: 1.2; }
+.fa-hero__facts span { display: block; font-family: var(--fa-serif-text); font-size: 1.55rem; color: var(--fa-navy); line-height: 1.2; }
 
 .fa-hero__media { position: relative; max-width: 440px; margin-left: auto; width: 100%; }
 .fa-hero__photo {
@@ -217,7 +218,7 @@ p { margin: 0 0 1em; }
 /* ---------- Marquee ---------- */
 .fa-marquee { background: var(--fa-navy); color: var(--fa-cream); overflow: hidden; padding-block: 22px; }
 .fa-marquee__track { display: flex; align-items: center; gap: 36px; width: max-content; animation: fa-marquee 38s linear infinite; }
-.fa-marquee span { font-family: var(--fa-serif); font-size: clamp(1.4rem, 2.6vw, 2.2rem); white-space: nowrap; }
+.fa-marquee span { font-family: var(--fa-serif-text); font-size: clamp(1.4rem, 2.6vw, 2.2rem); white-space: nowrap; }
 .fa-marquee i { width: 10px; height: 10px; border-radius: 50%; background: var(--fa-lilac); flex: none; }
 @keyframes fa-marquee { to { transform: translateX(-50%); } }
 
@@ -225,7 +226,7 @@ p { margin: 0 0 1em; }
 .fa-statement { position: relative; padding-block: var(--fa-section); overflow: hidden; }
 .fa-statement__text {
   position: relative;
-  font-family: var(--fa-serif); font-size: clamp(1.8rem, 4.2vw, 3.6rem);
+  font-family: var(--fa-serif-text); font-size: clamp(1.8rem, 4.2vw, 3.6rem);
   line-height: 1.18; color: var(--fa-navy-deep); max-width: 1000px; margin: 0;
   text-wrap: balance;
 }
@@ -306,9 +307,9 @@ html.fa-js .fa-steps__line span { transform: scaleX(0); }
 .fa-step__n {
   display: grid; place-items: center; width: 68px; height: 68px; border-radius: 50%;
   background: var(--fa-cream); border: 2px solid var(--fa-navy); color: var(--fa-navy);
-  font-family: var(--fa-serif); font-size: 1.5rem; margin-bottom: 1.4rem; position: relative; z-index: 1;
+  font-family: var(--fa-serif-text); font-size: 1.5rem; margin-bottom: 1.4rem; position: relative; z-index: 1;
 }
-.fa-step h3 { font-family: var(--fa-serif); font-size: 1.6rem; color: var(--fa-navy-deep); margin-bottom: .5rem; }
+.fa-step h3 { font-family: var(--fa-serif-text); font-weight: 400; font-size: 1.6rem; color: var(--fa-navy-deep); margin-bottom: .5rem; }
 .fa-step p { color: var(--fa-muted); font-size: .98rem; }
 
 /* ---------- Sobre mí ---------- */
@@ -321,7 +322,7 @@ html.fa-js .fa-steps__line span { transform: scaleX(0); }
 .fa-signature { display: flex; align-items: center; gap: 16px; margin-top: 2rem; padding-top: 1.6rem; border-top: 1px solid rgba(40, 75, 112, .15); }
 .fa-signature img { width: 64px; height: 64px; border-radius: 50%; }
 .fa-signature p { margin: 0; color: var(--fa-muted); font-size: .9rem; line-height: 1.4; }
-.fa-signature strong { display: block; font-family: var(--fa-serif); font-weight: 400; font-size: 1.3rem; color: var(--fa-navy-deep); }
+.fa-signature strong { display: block; font-family: var(--fa-serif-text); font-weight: 400; font-size: 1.3rem; color: var(--fa-navy-deep); }
 
 /* ---------- FAQ ---------- */
 .fa-faq { padding-block: var(--fa-section); background: var(--fa-white); }
@@ -330,7 +331,7 @@ html.fa-js .fa-steps__line span { transform: scaleX(0); }
 .fa-faq__item { border-bottom: 1px solid rgba(40, 75, 112, .14); }
 .fa-faq__item summary {
   list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 20px;
-  padding: 26px 0; font-family: var(--fa-serif); font-size: clamp(1.25rem, 1.8vw, 1.55rem); color: var(--fa-navy-deep); line-height: 1.25;
+  padding: 26px 0; font-family: var(--fa-serif-text); font-size: clamp(1.25rem, 1.8vw, 1.55rem); color: var(--fa-navy-deep); line-height: 1.25;
 }
 .fa-faq__item summary::-webkit-details-marker { display: none; }
 .fa-faq__item summary::after {

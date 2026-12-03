@@ -227,11 +227,12 @@ p { margin: 0 0 1em; }
 .fa-statement__text {
   position: relative;
   font-family: var(--fa-serif-text); font-size: clamp(1.8rem, 4.2vw, 3.6rem);
-  line-height: 1.18; color: var(--fa-navy-deep); max-width: 1000px; margin: 0;
+  line-height: 1.18; color: var(--fa-navy-deep); max-width: 1040px;
+  margin: 0 0 .6rem -.3em; padding: .12em .3em; border-radius: 16px;
+  background-color: rgba(223, 229, 243, 0); transition: background-color .45s ease;
   text-wrap: balance;
 }
-.fa-statement__text .fa-sword { transition: color .2s; }
-html.fa-js .fa-statement__text .fa-sword { color: rgba(26, 51, 80, .16); }
+.fa-statement__text:hover { background-color: var(--fa-lilac-soft); }
 
 /* ---------- Secciones genéricas ---------- */
 .fa-section-head { max-width: 760px; margin-bottom: clamp(40px, 6vw, 80px); }
@@ -432,6 +433,5 @@ html.fa-js .fa-steps__line span { transform: scaleX(0); }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
   .fa-marquee__track { animation: none; }
   .fa-stack__item { position: relative; top: auto; }
-  html.fa-js .fa-statement__text .fa-sword { color: inherit; }
   html.fa-js .fa-steps__line span { transform: none; }
 }
